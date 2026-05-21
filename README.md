@@ -1,4 +1,4 @@
-# 📊 Misión 2 – Guardianes de la Base de Datos
+# Misión 2  Guardianes de la Base de Datos
 
 El objetivo es **diseñar y consultar una base de datos relacional** a partir de archivos CSV, aplicando:
 
@@ -10,7 +10,7 @@ El objetivo es **diseñar y consultar una base de datos relacional** a partir de
 
 ---
 
-## 📂 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 mini-reto-sql/
@@ -34,7 +34,7 @@ mini-reto-sql/
 
 ---
 
-## 🗂 Modelo Entidad-Relación (MER)
+## Modelo Entidad-Relación (MER)
 
 - Entidad **Title** → películas y series  
 - Entidad **Person** → actores, directores, etc.  
@@ -45,7 +45,7 @@ mini-reto-sql/
 
 ---
 
-## 🛠️ Preparación de la base de datos
+## Preparación de la base de datos
 
 Para la realización de este proyecto usé los datasets **titles** y **credits** con los cuales diseñé el MER
 para que sean fáciles de usar limpié y mejoré el formato dejando como datasets finales **title**, 
@@ -53,7 +53,7 @@ para que sean fáciles de usar limpié y mejoré el formato dejando como dataset
 
 ---
 
-## 🔎 Consultas principales
+## Consultas principales
 
 Consultas implementadas en `sql/queries.sql`:
 
@@ -95,7 +95,7 @@ LIMIT 10;
 ![Películas y directores](results/3.png)
 ---
 
-## ⚡ Optimización
+## Optimización
 
 Se agregaron índices en las columnas más utilizadas, para cumplir con la optimización:
 
@@ -108,7 +108,7 @@ CREATE INDEX idx_title_type   ON title(type);
 
 ---
 
-## 🏆 Conclusión
+## Conclusión
 
 Este mini-reto permitió practicar:  
 - **Modelado y normalización de datos** a partir de fuentes crudas.  
